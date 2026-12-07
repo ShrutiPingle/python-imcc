@@ -13,7 +13,13 @@ marks=np.array([[10,20,30,40,101],[50,60,70,80,102],[11,22,33,44,103],[55,66,77,
 # print(np.linspace(0,100,5)) #slices array in 5 parts
 
 #indexing and slicing
-print(marks[0]) # markse of 1st studet
-print(marks[:,1]) # marks from column 1 , so second subject
-print(marks[1,2]) # 2nd student 3rd subject
-print(marks[0:2,:]) #marks of first two studs
+# print(marks[0]) # markse of 1st studet
+# print(marks[:,1]) # marks from column 1 , so second subject
+# print(marks[1,2]) # 2nd student 3rd subject
+# print(marks[0:2,:]) #marks of first two studs
+
+#mathematical operartions on array
+print(marks+5)
+print(marks*2)
+print(marks-10)
+print(marks/2)
