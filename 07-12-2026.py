@@ -25,7 +25,11 @@ marks=np.array([[10,20,30,40,101],[50,60,70,80,102],[11,22,33,44,103],[55,66,77,
 # print(marks/2)
 
 #aggreagation fuction
-print(marks.sum())
-print(marks.mean()) #average
-print(marks.min())
-print(marks.max())
+# print(marks.sum())
+# print(marks.mean()) #average
+# print(marks.min())
+# print(marks.max())
+
+#axis function
+print(marks.mean(axis=0)) #subject wise avg
+print(marks.mean(axis=1)) #student wise avg
