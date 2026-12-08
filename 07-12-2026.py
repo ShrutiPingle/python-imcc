@@ -31,5 +31,17 @@ marks=np.array([[10,20,30,40,101],[50,60,70,80,102],[11,22,33,44,103],[55,66,77,
 # print(marks.max())
 
 #axis function
-print(marks.mean(axis=0)) #subject wise avg
-print(marks.mean(axis=1)) #student wise avg
+print("subject wise avg:",marks.mean(axis=0)) #subject wise avg
+print("student wise avg:",marks.mean(axis=1)) #student wise avg
+
+#number of failed students
+failed=(marks<40).sum(axis=1)
+print("number of falied students:",failed)
+
+#highest marks in each subject
+print("highest marks in each subject",marks.max(axis=1))
+
+#lowest marks in each subject
+print("lowest marks in each subject",marks.min(axis=1))
+
+#find the total marks obtained by each student
