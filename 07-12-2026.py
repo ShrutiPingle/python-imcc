@@ -1,5 +1,6 @@
 import numpy as np
 marks=np.array([[10,20,30,40,101],[50,60,70,80,102],[11,22,33,44,103],[55,66,77,88,104]])
+studs=np.array(['sneha','bheem','chutki','jaggu'])
 # print(marks)
 # print(marks.ndim)
 # print(marks.shape)
@@ -45,3 +46,17 @@ print("highest marks in each subject",marks.max(axis=1))
 print("lowest marks in each subject",marks.min(axis=1))
 
 #find the total marks obtained by each student
+totM=marks.sum(axis=1)
+# print("Total marks:",totM)
+
+#each students how much total marks:
+for i in range(len(studs)):
+  print(f"{studs[i]} : {totM[i]}")
+
+#identify students scoring above 75% avg
+stud_avg=marks.mean(axis=1)
+print(stud_avg)
+top_stud=studs[stud_avg>75]
+print("students scoring above 75% avg:",top_stud)
+
+#add grace marks withou allowing any marks to exceed 100
