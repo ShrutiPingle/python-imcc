@@ -41,3 +41,9 @@ category_report=df.groupby("Category").agg(
 # print(category_report.round(2))
 
 # overall Summary
+print("Total Revenue:", df["Revenue"].sum())
+print("Total Quantity:", df["Quantity"].sum())
+print("Avergae revenue per order", df["Revenue"].mean())
+print("Highest order revenue", df["Revenue"].max())
+print("Lowest order revenue", df["Revenue"].min())
+print("Total orders:", df["OrderID"].count())
