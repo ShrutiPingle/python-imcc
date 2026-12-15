@@ -39,4 +39,7 @@ clean_df=df.dropna()
 # print(clean_df)
 
 df["Marks"]=df["Marks"].fillna(df["Marks"].mean())
-print(df)
+df["Attendence"]=df["Attendence"].fillna(df["Attendence"].mean())
+# print(df)
+
+#identify duplicate records
