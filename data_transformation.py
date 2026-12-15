@@ -9,3 +9,24 @@ df["Revenue"]=df["Quantity"]*df["Price"]
 df["Price_category"]=df["Price"].apply(lambda x:"Premium" if x>100 else "Meadium" if x>=30 else "Budget")
 # print(df)
 
+df["Discount"]=df["Price"]*0.10
+df["Disc_Price"]=df["Price"]-df["Discount"]
+# print(df[["Product","Price","Discount","Disc_Price"]])
+
+disc_rates={
+  "Electronics":0.10,
+  "Furniture":0.15,
+  "Office_Supplies":0.15,
+  "Stationery":0.08,
+}
+
+df["Discount_Rate"]=df["Category"].map(disc_rates)
+df["Final_Price"]=(df["Price"]*(1-df["Discount_Rate"]))
+
+# print(df[["Product","Price","Category","Discount_Rate","Final_Price"]])
+
+category_sales=df.groupby("Category")["Revenue"].sum()
+# print(category_sales)
+
+category_qt=df.groupby("Category")["Quantity"].sum()
+print(category_qt)
