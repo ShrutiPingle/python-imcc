@@ -29,4 +29,15 @@ category_sales=df.groupby("Category")["Revenue"].sum()
 # print(category_sales)
 
 category_qt=df.groupby("Category")["Quantity"].sum()
-print(category_qt)
+# print(category_qt)
+
+category_report=df.groupby("Category").agg(
+  Total_ord=("OrderID","count"),
+  Total_qty=("Quantity","sum"),
+  Total_rev=("Revenue","sum"),
+  Avg_ord_rev=("Revenue","mean"),
+  Avg_unit_price=("Price","mean")
+)
+# print(category_report.round(2))
+
+# overall Summary
