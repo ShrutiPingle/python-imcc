@@ -1,7 +1,7 @@
 import pandas as pd
 
 df=pd.read_csv("sales.csv")#reading csv file
-print(df)
+# print(df)
 # print(df.head())#returns first five records
 # print(df.tail())#returns last five records
 # print(df.shape)#returns number of rows and columns
@@ -13,8 +13,10 @@ print(df)
 
 # the products based on the price
 exp_product= df[df['Price']>100]
-print(exp_product)
+print("EXPENSIVE PRODUCTS:\n",exp_product)
 
 #filteringthe data based on multiple conditions
 res=df[(df["Category"]=="Electronics")& (df["Price"]>100)]
-print(res)
+print("Expensive products in Electronics:\n",res)
+
+#Data transformation
