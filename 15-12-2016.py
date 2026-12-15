@@ -43,3 +43,8 @@ df["Attendence"]=df["Attendence"].fillna(df["Attendence"].mean())
 # print(df)
 
 #identify duplicate records
+# print(df.duplicated())
+
+#remove duplicate records
+df=df.drop_duplicates()
+print(df)
