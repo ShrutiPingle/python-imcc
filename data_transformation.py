@@ -41,9 +41,45 @@ category_report=df.groupby("Category").agg(
 # print(category_report.round(2))
 
 # overall Summary
-print("Total Revenue:", df["Revenue"].sum())
-print("Total Quantity:", df["Quantity"].sum())
-print("Avergae revenue per order", df["Revenue"].mean())
-print("Highest order revenue", df["Revenue"].max())
-print("Lowest order revenue", df["Revenue"].min())
-print("Total orders:", df["OrderID"].count())
+# print("Total Revenue:", df["Revenue"].sum())
+# print("Total Quantity:", df["Quantity"].sum())
+# print("Avergae revenue per order", df["Revenue"].mean())
+# print("Highest order revenue", df["Revenue"].max())
+# print("Lowest order revenue", df["Revenue"].min())
+# print("Total orders:", df["OrderID"].count())
+
+
+
+#------------------Combining data frames-----------------
+group1=pd.DataFrame({
+  "Name":["Swara","Bharat"],
+  "Marks":[85,78]
+})
+
+group2=pd.DataFrame({
+  "Name":["Charu","Dev"],
+  "Marks":[65,95]
+})
+
+combined=pd.concat(
+  [group1,group2],
+  ignore_index=True
+)
+# print(combined)
+
+students=pd.DataFrame({
+  "Rno":[101,102,103],
+  "Name":["Charu","Dev","Ashish"]
+})
+marks=pd.DataFrame({
+  "Rno":[101,102,103],
+  "Python":[78,65,85],
+  "DSA":[87,84,96],
+  "ADBMS":[85,86,86]
+})
+
+res=pd.merge(students,marks,on="Rno")
+# print(res)
+
+r1=pd.merge(students,marks,on="Rno",how="inner")
+print(r1)
