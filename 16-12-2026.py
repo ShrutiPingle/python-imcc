@@ -1,0 +1,28 @@
+import numpy as np
+import matplotlib.pyplot as plt
+
+# students array
+students=np.array(["charu","bharat","swara","ashish","rohan"])
+
+# marks
+marks=np.array([
+  [78,85,94,82],
+  [89,35,96,79],
+  [63,65,78,98],
+  [34,65,77,66],
+  [55,44,33,88]
+])
+
+subjects=["Python","DSA","ADBMS","NT"]
+print(marks)
+print(subjects)
+
+#calculate subject wise avg
+sub_avg=marks.mean(axis=0)
+
+#calculate student wise avg
+std_avg=marks.mean(axis=1)
+
+# print("Subject wise avg:",sub_avg)
+# print("Student wise avg:",std_avg)
+
