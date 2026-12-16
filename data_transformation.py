@@ -1,4 +1,6 @@
 import pandas as pd
+import matplotlib.pyplot as plt
+
 df=pd.read_csv("sales.csv")
 # print(df)
 
@@ -108,4 +110,25 @@ sensor_data["Hour"]=sensor_data["Date"].dt.hour
 
 sensor_data["Dateonly"]=sensor_data["Date"].dt.date
 daily_avg=sensor_data.groupby("Dateonly")["Temperature"].mean()
-print(daily_avg)
+# print(daily_avg)
+
+
+# --------------visulasiation
+df.groupby("Product")["Revenue"].sum().plot(
+  kind="bar",
+  title="Product wise Revenue"
+)
+# plt.show()
+
+sensor_data["Temperature"].plot(
+  kind="hist",
+  title="Temperature distribution",
+  bins=5
+)
+# plt.show()
+
+sensor_data["Temperature"].plot(
+  kind="line",
+  title="Temperature variation"
+)
+plt.show()
