@@ -55,3 +55,18 @@ std_avg=marks.mean(axis=1)
 # plt.ylim(0,100)
 # plt.grid(axis="y")
 # plt.show()
+
+# multiple line plots
+plt.plot(subjects,marks[0],marker="o",label="charu")
+plt.plot(subjects,marks[1],marker="s",label="bharat")
+plt.plot(subjects,marks[2],marker="^",label="swara")
+plt.plot(subjects,marks[3],marker="d",label="ashish")
+plt.plot(subjects,marks[4],marker="*",label="rohan")
+
+plt.title("subject wise stude performance")
+plt.xlabel("subjects")
+plt.ylabel("marks")
+plt.legend()
+plt.ylim(0,100)
+plt.grid(axis="y")
+plt.show()
