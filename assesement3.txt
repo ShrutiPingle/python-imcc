@@ -1,1 +1,7 @@
-case study1:Problem statemnet
+Case Study 1: Problem Statement
+Using the Tips dataset:
+1. Extract total bill and tip as NumPy arrays.(2 M)
+2. Detect missing values in tip and total bill. (5 M)
+3. Fill missing tip with the median.(5 M)
+4. Rank customers by tip percentage.(5 M)
+5. Scatter plot: total bill vs tip. (8 M)
