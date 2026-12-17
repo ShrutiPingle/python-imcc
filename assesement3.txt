@@ -5,3 +5,4 @@ Using the Tips dataset:
 3. Fill missing tip with the median.(5 M)
 4. Rank customers by tip percentage.(5 M)
 5. Scatter plot: total bill vs tip. (8 M)
+
