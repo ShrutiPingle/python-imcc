@@ -11,8 +11,30 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 
 car_crashes=sns.load_dataset('car_crashes')
-# print(car_crashes[:10])
 
-#1
+# 1 
 total_crash_np=car_crashes['total'].to_numpy()
-print(total_crash_np[:10])
+print(total_crash_np)
+
+# 2 
+alcohol_crashes=pd.Series(car_crashes['alcohol'])
+print(alcohol_crashes)
+
+# 3 
+print(car_crashes.isnull().sum())
+mean_value=car_crashes['not_distracted'].mean()
+car_crashes['not_distracted']=car_crashes['not_distracted'].fillna(mean_value)
+print(car_crashes.isnull().sum())
+
+# 4 
+median_speeding=car_crashes['speeding'].median()
+high_speeding=car_crashes[car_crashes['speeding'] > median_speeding]
+print(high_speeding)
+
+# 5
+plt.scatter(car_crashes['alcohol'], car_crashes['speeding'])
+plt.xlabel('Alcohol')
+plt.ylabel('Speeding')
+plt.title('Alcohol vs Speeding')
+plt.grid(True)
+plt.show()
