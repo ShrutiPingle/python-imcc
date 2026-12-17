@@ -48,4 +48,27 @@ cat_rev=df.groupby("Category")["Revenue"].sum()
 # plt.show()
 
 #scatter plot
+# plt.scatter(
+#   df["Quantity"],
+#   df["Revenue"],
+#   color="crimson",
+#   s=100
+# )
+# plt.title("Quantity vs revenue")
+# plt.xlabel("Quantity")
+# plt.ylabel("Revenue")
+# plt.grid(True)
+# plt.show()
 
+#line plot
+plt.plot(
+  df["OrderID"],
+  df["Revenue"],
+  color="crimson",
+  marker="*"
+)
+plt.title("revenue across orders")
+plt.xlabel("OrderID")
+plt.ylabel("Revenue")
+plt.grid(True)
+plt.show()
