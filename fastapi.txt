@@ -1,0 +1,8 @@
+PS D:\vs code\python\student_api> python -m venv venv
+PS D:\vs code\python\student_api> venv\Scripts\activate
+(venv) PS D:\vs code\python\student_api> pip install fastapi
+
+pip install uvicorn
+pip install pydantic
+
+uvicorn main:app --reload
