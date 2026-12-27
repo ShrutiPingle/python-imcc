@@ -83,3 +83,24 @@
 # n2=nums(20)
 # n3=n1+n2
 # print(n3.val)
+
+#------------------------------------------------------
+# class clac:
+#   str1="hello world"
+
+#   @classmethod
+#   def disp(cls):
+#     print(cls.str1)
+
+#   @staticmethod
+#   def add(a,b):
+#     return a+b
+
+# # print(clac.add(10,24))
+# clac.disp()
+
+#---------------------------------------------------------
+# def ann_sal(month_sal):
+#   return month_sal*12
+# print(ann_sal(40000))
+
