@@ -61,3 +61,30 @@
 # else:
 #   print("loop completed")
 
+# with open("studs1.txt","w") as fs:
+#   fs.write("shruti\n")
+#   fs.write("bheem\n")
+#   fs.write("chutki\n")
+
+# f1=open("studs.txt","r")
+# all=f1.read()
+# print(all)
+# f1.close()
+
+# f2=open("studs.txt","r")
+# all=f2.readlines()
+# print(all)
+# f2.close()
+
+# with open("studs1.txt","w") as fs:
+#   names=["shinchan\n","masao\n","kazma\n","nene\n"]
+#   fs.writelines(names)
+
+# f = open("studs.txt", "r")
+# print(f.read())
+# f.seek(0)
+# print(f.read())
+# f.close()
+
+with open("studs1.txt","a") as fs:
+  fs.write("Bo-chan\n")
