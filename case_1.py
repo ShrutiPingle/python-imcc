@@ -32,6 +32,9 @@
 # print(min(mlist))
 # print(sum(mlist))
 
-sd={"name":"shruti","age":21,"course":"MCA"}
-for key,val in sd.items():
-  print(key,":",val)
+# sd={"name":"shruti","age":21,"course":"MCA"}
+# for key,val in sd.items():
+#   print(key,":",val)
+
+# subs=("python","dsa","ntim","adbms","pracs")
+# print(subs[0]," ",subs[-1])
