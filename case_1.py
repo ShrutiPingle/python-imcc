@@ -1,18 +1,18 @@
-sname="shruti"
-age=21
-per1=92.0
-admitted=True
+# sname="shruti"
+# age=21
+# per1=92.0
+# admitted=True
 # print(type(sname))
 # print(type(age))
 # print(type(per1))
 # print(type(admitted))
 
-m1=int(input("enter marks for python: "))
-m2=int(input("enter marks for ADMBS: "))
-m3=int(input("enter marks for NTIM: "))
-tot=m1+m2+m3
-mavg=tot/3
-per= (tot/300)*100
+# m1=int(input("enter marks for python: "))
+# m2=int(input("enter marks for ADMBS: "))
+# m3=int(input("enter marks for NTIM: "))
+# tot=m1+m2+m3
+# mavg=tot/3
+# per= (tot/300)*100
 
 # print("total:",tot)
 # print("average:",mavg)
@@ -26,3 +26,12 @@ per= (tot/300)*100
 #   print("Grade: C")
 # else:
 #   print("Grade: D")
+
+# mlist=[75,90,88,67,57]
+# print(max(mlist))
+# print(min(mlist))
+# print(sum(mlist))
+
+sd={"name":"shruti","age":21,"course":"MCA"}
+for key,val in sd.items():
+  print(key,":",val)
