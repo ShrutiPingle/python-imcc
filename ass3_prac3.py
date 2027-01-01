@@ -22,4 +22,38 @@ print(df.isnull().sum())
 df["dbms"]=df["dbms"].fillna(df["dbms"].mean())
 df["python"]=df["python"].fillna(df["python"].mean())
 
-print(df)
+# print(df)
+
+df["total_marks"]=df["python"]+df["dbms"]+df["dsa"]
+
+df["rank"]=df["total_marks"].rank(ascending=False)
+
+# print(df)
+
+plt.plot(
+  df["name"],
+  df["python"],
+  label="python",
+  color="orange",
+  marker="*"
+)
+
+plt.plot(
+  df["name"],
+  df["dbms"],
+  label="dbms",
+  color="red",
+  marker="o"
+)
+
+plt.plot(
+  df["name"],
+  df["dsa"],
+  label="dsa",
+  color="purple",
+  marker="s"
+)
+
+plt.xlabel("students")
+plt.ylabel("marks")
+plt.show()
