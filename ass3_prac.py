@@ -1,23 +1,10 @@
+import pandas as pd
 import numpy as np
+import matplotlib.pyplot as plt
 
-# arr1=np.array([10,20,30,40,50,60])
+df =pd.DataFrame({
+  "total_bill":[200, 350, 500, 150, 400, 600],
+  "tip":[20, 40, np.nan, 15, 50, 60]
+})
 
-# print(arr1.dtype)
-
-# print(np.max(arr1))
-# print(np.min(arr1))
-# print(np.sum(arr1))
-# print(np.mean(arr1))
-# print(np.std(arr1))
-# print(np.var(arr1))
-
-# arr2=np.arange(1,21)
-# print(arr2)
-
-marks2 = np.array([
-    [70, 80, 90],
-    [60, 75, 85],
-    [88, 92, 78]
-])
-
-print(marks2)
+print(df)
